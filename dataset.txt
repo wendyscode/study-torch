@@ -1,0 +1,29 @@
+<회기>
+01_california.py
+02_diabetes.py
+03_boston.py
+
+<이중분류>
+04_dacon_ddarung.py
+05_kaggle bike.py
+06_cancer.py
+07_santander.py
+
+<다중분류>
+08_wine.py
+09_fetch_covtype.py
+10_digits.py
+
+<CNN>
+11_mnist.py
+12_fashion.py
+13_cifar10.py
+14_cifar100.py
+
+15 man_horse.py
+16 rgb.py
+
+17_man_woman.py
+18 cat_dog.py
+
+16_jena.py.py
